@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        配色原则：一个薄荷绿主色 + 黑白灰，纯色平涂，不使用任何渐变。
+        页面是偏冷的浅灰，卡片纯白，描边用极浅的灰线。
+    -->
+    <color name="bg">#F4F6F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="line">#E5E9E7</color>
+
+    <color name="brand">#0F9D7A</color>
+    <color name="brand_deep">#0A7F62</color>
+    <color name="brand_soft">#E3F4EE</color>
+
+    <color name="text_primary">#17211E</color>
+    <color name="text_secondary">#66736F</color>
+    <color name="text_tertiary">#98A39F</color>
+    <color name="icon_muted">#C3CDC9</color>
+
+    <color name="ripple">#1F0F9D7A</color>
+
+    <!-- 响铃界面：夜里不刺眼 -->
+    <color name="night_bg">#0E1412</color>
+    <color name="night_text">#F1F5F3</color>
+    <color name="night_secondary">#9AACA5</color>
+    <color name="night_line">#2B3531</color>
+
+</resources>

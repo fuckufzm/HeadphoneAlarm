@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    应用里的"耳机 + 钟"线性图标（24 网格）。
+    纯黑绘制，使用时用 android:tint 上色；与桌面图标、通知图标是同一套几何。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 头梁 -->
+    <path
+        android:pathData="M3.5,13 A8.5,8.5 0 0 1 20.5,13"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 耳罩 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M2.4,14.3 A1.9,1.9 0 0 1 6.2,14.3 V17.7 A1.9,1.9 0 0 1 2.4,17.7 Z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M17.8,14.3 A1.9,1.9 0 0 1 21.6,14.3 V17.7 A1.9,1.9 0 0 1 17.8,17.7 Z" />
+
+    <!-- 钟面 -->
+    <path
+        android:pathData="M8.4,14.6 A3.6,3.6 0 1 0 15.6,14.6 A3.6,3.6 0 1 0 8.4,14.6"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.4" />
+
+    <!-- 指针 -->
+    <path
+        android:pathData="M12,12.6 V14.6 L13.5,15.5"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

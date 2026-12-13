@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">耳机闹钟</string>
+
+    <!-- 主界面 -->
+    <string name="headphone_none">未连接耳机 · 闹钟不会外放</string>
+    <string name="headphone_connected">已连接耳机：%1$s</string>
+    <string name="setting_title">设置</string>
+    <string name="setting_channel">输出通道</string>
+    <string name="setting_no_headphone">没有耳机时</string>
+    <string name="setting_vibrate">响铃时震动</string>
+    <string name="add_alarm">添加闹钟</string>
+    <string name="empty_title">还没有闹钟</string>
+    <string name="empty_hint">点下面的按钮添加一个</string>
+    <string name="hint_long_press">点按修改时间 · 开关启停 · 长按删除</string>
+    <string name="hint_battery">如果闹钟偶尔不响，请在系统设置里允许本应用自启动，并关闭对它的电池优化。</string>
+
+    <string-array name="channel_options">
+        <item>严格仅耳机（推荐，绝不外放）</item>
+        <item>系统闹钟通道（个别机型可能仍会外放）</item>
+    </string-array>
+
+    <!-- 设置行里显示的短名称 -->
+    <string-array name="channel_short">
+        <item>严格仅耳机</item>
+        <item>系统闹钟通道</item>
+    </string-array>
+
+    <string-array name="no_headphone_options">
+        <item>等待耳机接入（最多 5 分钟）</item>
+        <item>只震动，不出声</item>
+        <item>外放兜底</item>
+    </string-array>
+
+    <string-array name="no_headphone_short">
+        <item>等待耳机</item>
+        <item>只震动</item>
+        <item>外放兜底</item>
+    </string-array>
+
+    <string-array name="day_names">
+        <item>星期一</item>
+        <item>星期二</item>
+        <item>星期三</item>
+        <item>星期四</item>
+        <item>星期五</item>
+        <item>星期六</item>
+        <item>星期日</item>
+    </string-array>
+
+    <string-array name="day_short">
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+        <item>周日</item>
+    </string-array>
+
+    <string name="pick_time">选择时间</string>
+    <string name="use_24_hour">24 小时制</string>
+    <string name="am">上午</string>
+    <string name="pm">下午</string>
+    <string name="pick_days">选择重复日（都不选＝只响一次）</string>
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="confirm_delete">删除这个闹钟？</string>
+    <string name="saved">已保存</string>
+    <string name="once">只响一次</string>
+    <string name="go_settings">去设置</string>
+    <string name="need_exact_alarm">需要授予“精确闹钟”权限，否则闹钟可能不会准时响。</string>
+    <string name="need_full_screen">需要开启“全屏通知”，否则锁屏时看不到闹钟界面。</string>
+
+    <!-- 响铃界面 -->
+    <string name="dismiss">关闭</string>
+    <string name="snooze">稍后提醒</string>
+    <string name="state_waiting">未检测到耳机，插入耳机后立即响铃…</string>
+    <string name="state_playing">正在通过耳机播放</string>
+    <string name="state_silent">未检测到耳机：只震动，不出声</string>
+    <string name="state_silent_no_vibrate">未检测到耳机：不出声</string>
+    <string name="state_speaker">正在外放（兜底模式）</string>
+
+    <!-- 通知 -->
+    <string name="channel_name">闹钟响铃</string>
+    <string name="channel_desc">闹钟响铃时的前台通知</string>
+    <string name="notif_title">耳机闹钟</string>
+    <string name="notif_waiting">等待耳机接入…</string>
+    <string name="notif_playing">正在通过耳机播放</string>
+    <string name="notif_silent">只震动，不出声</string>
+    <string name="notif_silent_no_vibrate">不出声</string>
+    <string name="notif_speaker">正在外放</string>
+
+</resources>
