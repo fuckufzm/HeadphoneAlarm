@@ -80,3 +80,7 @@ adb install -r app\build\outputs\apk\debug\app-debug.apk
 ## 声明
 
 编译和 Lint 均已通过，但**没有在真机上跑过**，路由行为需要在你的手机上按上面的测试步骤确认。
+
+## 许可证
+
+[MIT](LICENSE)
